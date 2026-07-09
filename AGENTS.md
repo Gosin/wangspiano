@@ -26,6 +26,8 @@ the owner and add it to this list.
   `components/LandingPage.vue`, which takes a `locale` prop. `pages/index.vue`
   renders it as English, `pages/zh/index.vue` as Chinese.
 - `npm run dev` — dev server at http://localhost:3000
+- `npm run dev -- --host 0.0.0.0` — expose the dev server to other devices on
+  the same LAN; use the Network URL printed by Nuxt
 - `npm run build` / `npm run generate` / `npm run preview`
 
 ## Deployment

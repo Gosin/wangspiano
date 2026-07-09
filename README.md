@@ -38,6 +38,17 @@ yarn dev
 bun run dev
 ```
 
+To let another device on the same local network review the site, bind the
+development server to all network interfaces:
+
+```bash
+npm run dev -- --host 0.0.0.0
+```
+
+Open the **Network** URL printed by Nuxt (for example,
+`http://192.168.1.42:3000`) on the other device. Both devices must be on the
+same network, and macOS may ask you to allow incoming connections for Node.
+
 ## Production
 
 Build the application for production:
