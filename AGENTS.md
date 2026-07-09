@@ -21,9 +21,10 @@ the owner and add it to this list.
 
 ## Stack & commands
 
-- Nuxt 3 + Vue 3, no other runtime dependencies. The entire site lives in
-  `app.vue` (no `pages/` directory). Keep it single-file until real routing
-  needs appear.
+- Nuxt 3 + Vue 3, no other runtime dependencies.
+- The whole landing page (copy, head/SEO tags, styles, piano synth) lives in
+  `components/LandingPage.vue`, which takes a `locale` prop. `pages/index.vue`
+  renders it as English, `pages/zh/index.vue` as Chinese.
 - `npm run dev` — dev server at http://localhost:3000
 - `npm run build` / `npm run generate` / `npm run preview`
 
@@ -39,16 +40,28 @@ the owner and add it to this list.
 
 ## Internationalization
 
-The page is bilingual (English / Simplified Chinese) via a plain `copy`
-dictionary in `app.vue` — deliberately no i18n module.
+The site is bilingual (English / Simplified Chinese) via a plain `copy`
+dictionary in `LandingPage.vue` — deliberately no i18n module.
 
-- `locale` ref toggles `en`/`zh`; persisted in `localStorage`
-  (`wangspiano-lang`) and defaults to Chinese when `navigator.language`
-  starts with `zh`.
+- English lives at `/`, Chinese at `/zh` — separate URLs so both languages
+  are indexable. The header language switch is a plain `NuxtLink` between
+  them; do not add client-side locale auto-redirects (they hurt SEO).
 - **Every copy change must update both `copy.en` and `copy.zh`.** Keep the two
   structures identical (same keys, same array shapes).
-- `useHead` derives `<html lang>`, title, and meta description reactively from
-  the locale.
+- `useHead`/`useSeoMeta` derive `<html lang>`, title, description,
+  canonical, hreflang alternates, and Open Graph tags from the `locale` prop.
+
+## SEO
+
+Live at **https://wangspiano.com**. In place: canonical + hreflang links,
+Open Graph/Twitter meta, JSON-LD (`LocalBusiness` + `EducationalOrganization`
+with the teacher as founder) in `LandingPage.vue`, and `public/robots.txt`,
+`public/sitemap.xml`, `public/llms.txt`, `public/og-image.png`.
+
+- If a page URL is added or removed, update `sitemap.xml` (and its hreflang
+  alternates) and `llms.txt`.
+- Keep JSON-LD facts in sync with the Facts section above — same
+  no-fabrication rule.
 
 ## Design system (don't drift from it casually)
 
