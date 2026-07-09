@@ -27,6 +27,16 @@ the owner and add it to this list.
 - `npm run dev` — dev server at http://localhost:3000
 - `npm run build` / `npm run generate` / `npm run preview`
 
+## Deployment
+
+- Hosted on Cloudflare (repo: github.com/Gosin/wangspiano), using Cloudflare's
+  **v3 build system**. Build command is `npm run build`; Nuxt/Nitro detects
+  Cloudflare and picks the right preset automatically.
+- Node is pinned via `.node-version` (and `engines` in `package.json`)
+  because current Nuxt 3.x requires Node `^20.19.0 || >=22.12.0`. Cloudflare's
+  v2 build system defaulted to Node 18 and failed the build; keep the pin so
+  builds don't depend on Cloudflare's default.
+
 ## Internationalization
 
 The page is bilingual (English / Simplified Chinese) via a plain `copy`
