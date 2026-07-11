@@ -17,7 +17,7 @@ the owner and add it to this list.
 - Master's degree: New York University (纽约大学)
 - Specialty: young beginners; adult students welcome
 - Lessons are one-on-one at her home studio in Champaign, IL
-- Contact: **wang.pianoland@gmail.com** (email is the only contact channel)
+- Contact: **hello@wangspiano.com** (email is the only contact channel)
 
 ## Stack & commands
 

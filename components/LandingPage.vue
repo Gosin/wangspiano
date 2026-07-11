@@ -8,13 +8,13 @@ const props = defineProps({
 })
 
 const site = 'https://wangspiano.com'
-const email = 'wang.pianoland@gmail.com'
+const email = 'hello@wangspiano.com'
 
 const copy = {
   en: {
     title: "Wang's Piano 王的琴 · Piano Lessons in Champaign, IL",
     description:
-      "Wang's Piano is Xuejiao Wang's home piano studio in Champaign, Illinois. Patient, playful lessons for young beginners — adult students welcome. Email wang.pianoland@gmail.com.",
+      "Wang's Piano is Xuejiao Wang's home piano studio in Champaign, Illinois. Patient, playful lessons for young beginners — adult students welcome. Email hello@wangspiano.com.",
     langSwitch: '中文',
     emailCta: 'Email Mrs. Wang',
     heroEyebrow: 'A home piano studio in Champaign, Illinois',
@@ -60,7 +60,7 @@ const copy = {
   zh: {
     title: "王的琴 Wang's Piano · 香槟家庭钢琴课",
     description:
-      '王的琴是王雪姣老师位于伊利诺伊州香槟市的家庭钢琴工作室。耐心、有趣的钢琴启蒙课，也欢迎成人学生。咨询邮箱 wang.pianoland@gmail.com。',
+      '王的琴是王雪姣老师位于伊利诺伊州香槟市的家庭钢琴工作室。耐心、有趣的钢琴启蒙课，也欢迎成人学生。咨询邮箱 hello@wangspiano.com。',
     langSwitch: 'English',
     emailCta: '给王老师写邮件',
     heroEyebrow: '伊利诺伊州香槟市 · 家庭钢琴工作室',
