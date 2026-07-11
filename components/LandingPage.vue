@@ -27,15 +27,11 @@ const copy = {
     aboutEyebrow: 'Your teacher',
     aboutTitle: 'Meet Xuejiao Wang',
     aboutParagraphs: [
-      "Xuejiao Wang (王雪姣) has been at the piano since she was four — the same age as many of her students when they begin. She earned her bachelor's degree at the National Academy of Chinese Theatre Arts in Beijing and her master's at New York University, and has performed on many occasions in China and abroad. She now teaches from her home in Champaign.",
+      "Xuejiao Wang (王雪姣) has been at the piano since she was four — the same age as many of her students when they begin. She earned her master's degree at New York University and has performed on many occasions in China and abroad. She now teaches from her home in Champaign.",
       "She's happiest working with young beginners: small hands, short attention spans, and the moment a song clicks for the very first time. Adult students — starting fresh or returning after years away — are always welcome too."
     ],
     glanceTitle: 'At a glance',
     glance: [
-      {
-        label: "Bachelor's degree",
-        value: 'National Academy of Chinese Theatre Arts, Beijing'
-      },
       { label: "Master's degree", value: 'New York University' },
       { label: 'At the piano', value: 'Since the age of four' },
       { label: 'Performance', value: 'Has performed in China and abroad' },
@@ -77,12 +73,11 @@ const copy = {
     aboutEyebrow: '你的老师',
     aboutTitle: '认识王雪姣',
     aboutParagraphs: [
-      '王老师四岁起就坐在钢琴前——和她许多学生开始学琴时差不多大。她本科毕业于中国戏曲学院，硕士毕业于纽约大学，曾多次在中国及海外登台演出，现在在香槟的家中教琴。',
+      '王老师四岁起就坐在钢琴前——和她许多学生开始学琴时差不多大。她硕士毕业于纽约大学，曾多次在中国及海外登台演出，现在在香槟的家中教琴。',
       '她最喜欢带小小初学者：小小的手、不长的专注力，还有一首曲子第一次弹顺时的那个瞬间。零基础或想重拾钢琴的成年学生同样欢迎。'
     ],
     glanceTitle: '简介',
     glance: [
-      { label: '本科', value: '中国戏曲学院（北京）' },
       { label: '硕士', value: '纽约大学' },
       { label: '琴龄', value: '四岁至今' },
       { label: '演出', value: '多次在中国及海外登台' },
@@ -138,10 +133,6 @@ const structuredData = {
     alternateName: '王雪姣',
     jobTitle: 'Piano Teacher',
     alumniOf: [
-      {
-        '@type': 'CollegeOrUniversity',
-        name: 'National Academy of Chinese Theatre Arts'
-      },
       { '@type': 'CollegeOrUniversity', name: 'New York University' }
     ]
   }
