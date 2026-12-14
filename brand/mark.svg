@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="192" viewBox="0 0 240 192" role="img" aria-label="Wang’s Piano · 王的琴">
+  <g id="white-keys" fill="#23212b">
+    <g>
+      <path fill-rule="evenodd" d="M12 0H117V51H12Q0 51 0 39V12Q0 0 12 0Z M12 6H117V45H12Q6 45 6 39V12Q6 6 12 6Z"/>
+      <path fill="#fffdf6" d="M12 6H117V45H12Q6 45 6 39V12Q6 6 12 6Z"/>
+    </g>
+    <g transform="translate(240 0) scale(-1 1)">
+      <path fill-rule="evenodd" d="M12 0H117V51H12Q0 51 0 39V12Q0 0 12 0Z M12 6H117V45H12Q6 45 6 39V12Q6 6 12 6Z"/>
+      <path fill="#fffdf6" d="M12 6H117V45H12Q6 45 6 39V12Q6 6 12 6Z"/>
+    </g>
+    <g>
+      <path fill-rule="evenodd" d="M12 45H117V99H12Q0 99 0 87V57Q0 45 12 45Z M12 51H117V93H12Q6 93 6 87V57Q6 51 12 51Z"/>
+      <path fill="#fffdf6" d="M12 51H117V93H12Q6 93 6 87V57Q6 51 12 51Z"/>
+    </g>
+    <g transform="translate(240 0) scale(-1 1)">
+      <path fill-rule="evenodd" d="M12 45H117V99H12Q0 99 0 87V57Q0 45 12 45Z M12 51H117V93H12Q6 93 6 87V57Q6 51 12 51Z"/>
+      <path fill="#fffdf6" d="M12 51H117V93H12Q6 93 6 87V57Q6 51 12 51Z"/>
+    </g>
+    <g>
+      <path fill-rule="evenodd" d="M12 93H117V147H12Q0 147 0 135V105Q0 93 12 93Z M12 99H117V141H12Q6 141 6 135V105Q6 99 12 99Z"/>
+      <path fill="#fffdf6" d="M12 99H117V141H12Q6 141 6 135V105Q6 99 12 99Z"/>
+    </g>
+    <g transform="translate(240 0) scale(-1 1)">
+      <path fill-rule="evenodd" d="M12 93H117V147H12Q0 147 0 135V105Q0 93 12 93Z M12 99H117V141H12Q6 141 6 135V105Q6 99 12 99Z"/>
+      <path fill="#fffdf6" d="M12 99H117V141H12Q6 141 6 135V105Q6 99 12 99Z"/>
+    </g>
+    <g>
+      <path fill-rule="evenodd" d="M12 141H117V192H12Q0 192 0 180V153Q0 141 12 141Z M12 147H117V186H12Q6 186 6 180V153Q6 147 12 147Z"/>
+      <path fill="#fffdf6" d="M12 147H117V186H12Q6 186 6 180V153Q6 147 12 147Z"/>
+    </g>
+    <g transform="translate(240 0) scale(-1 1)">
+      <path fill-rule="evenodd" d="M12 141H117V192H12Q0 192 0 180V153Q0 141 12 141Z M12 147H117V186H12Q6 186 6 180V153Q6 147 12 147Z"/>
+      <path fill="#fffdf6" d="M12 147H117V186H12Q6 186 6 180V153Q6 147 12 147Z"/>
+    </g>
+  </g>
+  <path id="felt" fill="#a93429" d="M116 0h8v38h-8z M116 154h8v38h-8z"/>
+  <g id="wang" fill="#23212b">
+    <path d="M109 48h22v96h-22z"/>
+    <rect x="46" y="37" width="148" height="22" rx="5"/>
+    <rect x="61" y="85" width="118" height="22" rx="5"/>
+    <rect x="33" y="133" width="174" height="22" rx="5"/>
+  </g>
+</svg>
