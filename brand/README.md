@@ -1,16 +1,26 @@
 # Wang’s Piano / 王的琴
 
-Keyboard butterfly design for review. These files are separate from the published site.
+Mirrored keyboard design for review. These files are separate from the published site.
 
 ![Bilingual logo, single ink, circular avatars at 80, 48 and 32 pixels, and 16 pixel icon](preview.png)
 
-Each wing mirrors a piano octave, with seven white keys and five black keys. Read from the bottom up, the black keys fall in groups of two and three. The upper three pairs and the butterfly’s body suggest 王. The keys fan out to follow the wings.
+Each half shows the four white keys from F through B and the three black keys between them. The black keys meet to form 王. A pair of eighth notes and three little rays sit above the keys.
 
-- Edit [mark.svg](mark.svg) for the master. The left and right wings are separate groups. Keep the proportions and leave at least one black key’s thickness clear on each side.
-- Use [mark.png](mark.png) at 1200 × 1200 when an app needs a transparent PNG. The white keys stay opaque.
-- Use [avatar.png](avatar.png) at 1080 × 1080 for YouTube. Center the full square without zooming. The ivory margin protects the corners in a circle.
-- Use [icon-16.png](icon-16.png) at 16 × 16. The simplified butterfly keeps both black-key groups and omits the thin white-key dividers.
-- Use [one-color.svg](one-color.svg) for printing in one ink. The paper shows through the white keys. Change the ebony fill to white for a dark surface.
-- Use [lockup.svg](lockup.svg) on light backgrounds at 280 pixels wide or larger. Young Serif Regular and Noto Serif SC SemiBold are outlined so no fonts need installing. When revising the master, update the embedded mark in this file too.
+## Lettering options
+
+The [comparison](options/comparison.png) shows these combinations from top to bottom. All lettering is outlined. No font installation is needed.
+
+1. [Caprasimo and Ma Shan Zheng](lockup.svg) — recommended for the rounded serifs and lively brushwork.
+2. [Fredoka and ZCOOL KuaiLe](options/fredoka.svg) — rounded English letters and angular Chinese strokes.
+3. [Pacifico and Ma Shan Zheng](options/pacifico.svg) — flowing script and brush lettering.
+4. [Bree Serif and Noto Serif SC](options/breeSerif.svg) — a more traditional pairing.
+
+## Using the artwork
+
+- Edit [mark.svg](mark.svg) for the master. The accents, white keys, felt and 王 are separate groups. Update the embedded mark in the chosen bilingual version too. Leave at least one black key’s thickness clear on each side.
+- Use [mark.png](mark.png) at 1200 × 1260 when an app needs a transparent PNG. The white keys stay opaque.
+- For YouTube, center the full [1080 × 1080 avatar](avatar.png) without zooming. The ivory margin protects the notes and corners in a circle.
+- Use [icon-16.png](icon-16.png) at 16 × 16. It omits the decorations to keep the keys legible.
+- Use [one-color.svg](one-color.svg) for printing in one ink. The paper shows through the white keys.
 
 The palette uses ebony `#23212b`, key white `#fffdf6`, felt red `#a93429` and ivory `#fbf7ee`.

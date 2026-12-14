@@ -1,36 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="316" height="316" viewBox="0 0 316 316" role="img" aria-label="Wang’s Piano · 王的琴">
-<g id="butterfly" transform="translate(174 28) rotate(-10 0 135)"><g id="left-wing">
-<path d="M0 51Q-2 24 -33 13" stroke="#23212b" stroke-width="8" fill="none"/>
-<circle cx="-34" cy="13" r="11" fill="#a93429"/>
-<g stroke="#23212b" stroke-width="8" stroke-linejoin="round" fill="#fffdf6">
-<path d="M0 44L-115 9Q-147 -2 -147 34Q-147 124 -87 157Q-150 213 -79 260Q-64 270 -44 262L0 244Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="252" viewBox="0 0 240 252" role="img" aria-label="Wang’s Piano · 王的琴">
+<g transform="translate(0 60) scale(1)">
+  <g id="white-keys" fill="#23212b">
+    <g>
+      <path fill-rule="evenodd" d="M12 0H117V51H12Q0 51 0 39V12Q0 0 12 0Z M12 6H117V45H12Q6 45 6 39V12Q6 6 12 6Z"/>
+      <path fill="#fffdf6" d="M12 6H117V45H12Q6 45 6 39V12Q6 6 12 6Z"/>
+    </g>
+    <g transform="translate(240 0) scale(-1 1)">
+      <path fill-rule="evenodd" d="M12 0H117V51H12Q0 51 0 39V12Q0 0 12 0Z M12 6H117V45H12Q6 45 6 39V12Q6 6 12 6Z"/>
+      <path fill="#fffdf6" d="M12 6H117V45H12Q6 45 6 39V12Q6 6 12 6Z"/>
+    </g>
+    <g>
+      <path fill-rule="evenodd" d="M12 45H117V99H12Q0 99 0 87V57Q0 45 12 45Z M12 51H117V93H12Q6 93 6 87V57Q6 51 12 51Z"/>
+      <path fill="#fffdf6" d="M12 51H117V93H12Q6 93 6 87V57Q6 51 12 51Z"/>
+    </g>
+    <g transform="translate(240 0) scale(-1 1)">
+      <path fill-rule="evenodd" d="M12 45H117V99H12Q0 99 0 87V57Q0 45 12 45Z M12 51H117V93H12Q6 93 6 87V57Q6 51 12 51Z"/>
+      <path fill="#fffdf6" d="M12 51H117V93H12Q6 93 6 87V57Q6 51 12 51Z"/>
+    </g>
+    <g>
+      <path fill-rule="evenodd" d="M12 93H117V147H12Q0 147 0 135V105Q0 93 12 93Z M12 99H117V141H12Q6 141 6 135V105Q6 99 12 99Z"/>
+      <path fill="#fffdf6" d="M12 99H117V141H12Q6 141 6 135V105Q6 99 12 99Z"/>
+    </g>
+    <g transform="translate(240 0) scale(-1 1)">
+      <path fill-rule="evenodd" d="M12 93H117V147H12Q0 147 0 135V105Q0 93 12 93Z M12 99H117V141H12Q6 141 6 135V105Q6 99 12 99Z"/>
+      <path fill="#fffdf6" d="M12 99H117V141H12Q6 141 6 135V105Q6 99 12 99Z"/>
+    </g>
+    <g>
+      <path fill-rule="evenodd" d="M12 141H117V192H12Q0 192 0 180V153Q0 141 12 141Z M12 147H117V186H12Q6 186 6 180V153Q6 147 12 147Z"/>
+      <path fill="#fffdf6" d="M12 147H117V186H12Q6 186 6 180V153Q6 147 12 147Z"/>
+    </g>
+    <g transform="translate(240 0) scale(-1 1)">
+      <path fill-rule="evenodd" d="M12 141H117V192H12Q0 192 0 180V153Q0 141 12 141Z M12 147H117V186H12Q6 186 6 180V153Q6 147 12 147Z"/>
+      <path fill="#fffdf6" d="M12 147H117V186H12Q6 186 6 180V153Q6 147 12 147Z"/>
+    </g>
+  </g>
+  <path id="felt" fill="#a93429" d="M116 0h8v38h-8z M116 154h8v38h-8z"/>
+  <g id="wang" fill="#23212b">
+    <path d="M109 48h22v96h-22z"/>
+    <rect x="46" y="37" width="148" height="22" rx="5"/>
+    <rect x="52" y="85" width="136" height="22" rx="5"/>
+    <rect x="42" y="133" width="156" height="22" rx="5"/>
+  </g>
 </g>
-<path d="M0 76L-145 59" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<g transform="translate(0 76) rotate(6.69)"><rect x="-76" y="-8" width="78" height="16" rx="3" fill="#23212b"/></g>
-<path d="M0 104L-135 102" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<g transform="translate(0 104) rotate(0.85)"><rect x="-76" y="-8" width="78" height="16" rx="3" fill="#23212b"/></g>
-<path d="M0 132L-113 137" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<g transform="translate(0 132) rotate(-2.53)"><rect x="-76" y="-8" width="78" height="16" rx="3" fill="#23212b"/></g>
-<path d="M0 160L-87 157" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<path d="M0 188L-115 198" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<g transform="translate(0 188) rotate(-4.97)"><rect x="-66" y="-8" width="68" height="16" rx="3" fill="#23212b"/></g>
-<path d="M0 216L-104 238" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<g transform="translate(0 216) rotate(-11.94)"><rect x="-66" y="-8" width="68" height="16" rx="3" fill="#23212b"/></g>
-</g><g id="right-wing" transform="scale(-1 1)"><path d="M0 51Q-2 24 -33 13" stroke="#23212b" stroke-width="8" fill="none"/>
-<circle cx="-34" cy="13" r="11" fill="#a93429"/>
-<g stroke="#23212b" stroke-width="8" stroke-linejoin="round" fill="#fffdf6">
-<path d="M0 44L-115 9Q-147 -2 -147 34Q-147 124 -87 157Q-150 213 -79 260Q-64 270 -44 262L0 244Z"/>
-</g>
-<path d="M0 76L-145 59" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<g transform="translate(0 76) rotate(6.69)"><rect x="-76" y="-8" width="78" height="16" rx="3" fill="#23212b"/></g>
-<path d="M0 104L-135 102" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<g transform="translate(0 104) rotate(0.85)"><rect x="-76" y="-8" width="78" height="16" rx="3" fill="#23212b"/></g>
-<path d="M0 132L-113 137" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<g transform="translate(0 132) rotate(-2.53)"><rect x="-76" y="-8" width="78" height="16" rx="3" fill="#23212b"/></g>
-<path d="M0 160L-87 157" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<path d="M0 188L-115 198" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<g transform="translate(0 188) rotate(-4.97)"><rect x="-66" y="-8" width="68" height="16" rx="3" fill="#23212b"/></g>
-<path d="M0 216L-104 238" stroke="#23212b" stroke-width="5" stroke-linecap="butt"/>
-<g transform="translate(0 216) rotate(-11.94)"><rect x="-66" y="-8" width="68" height="16" rx="3" fill="#23212b"/></g>
-</g><rect x="-8" y="76" width="16" height="56" rx="0" fill="#23212b"/><rect x="-5" y="136" width="10" height="112" rx="5" fill="#a93429"/><rect x="-5" y="47" width="10" height="20" rx="0" fill="#a93429"/><circle cy="43" r="15" fill="#23212b"/></g>
+  <g id="accents" fill="#a93429">
+    <path d="M15 45L5 37M33 38L23 16M54 37L57 26" stroke="#a93429" stroke-width="8" stroke-linecap="round"/>
+    <path d="M188 41V12L224 3V32H217V14L195 20V41Z"/>
+    <ellipse cx="184" cy="41" rx="12" ry="8.5" transform="rotate(-22 184 41)"/>
+    <ellipse cx="213" cy="32" rx="12" ry="8.5" transform="rotate(-22 213 32)"/>
+  </g>
 </svg>
